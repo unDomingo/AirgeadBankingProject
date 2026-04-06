@@ -1,0 +1,14 @@
+# Compiled files
+*.out
+*.exe
+*.o
+banking
+
+# Mac files
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
